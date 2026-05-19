@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FARA DENT | Dentista 24 Horas y a Domicilio en León, Guanajuato</title>
+  <meta name="description" content="Clínica dental en León, Gto. con urgencias 24 horas y servicio a domicilio. Blanqueamiento, diseño de sonrisa, implantes, ortodoncia y más. ⭐ 4.8 en Google. Llama: 477 290 6504">
+  <meta name="keywords" content="dentista León Guanajuato, dentista a domicilio León, urgencias dentales 24 horas León, clínica dental León, blanqueamiento dental León, diseño de sonrisa León, FARA DENT">
+  <meta property="og:title" content="FARA DENT | Dentista 24 Horas y a Domicilio en León, Guanajuato">
+  <meta property="og:description" content="La primera clínica dental móvil en León, Gto. Urgencias 24h, servicio a domicilio. ⭐ 4.8/5 en Google.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="brand_assets/FARADENT-LOGO.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            fp:  '#5C6AC4',
+            fd:  '#1E2259',
+            fm:  '#00BFA5',
+            fl:  '#F5F6FF',
+            fla: '#E8EAFF',
+            ft:  '#1E2259',
+            fg:  '#6B7280',
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body:    ['DM Sans', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    :root {
+      --fp: #5C6AC4;
+      --fd: #1E2259;
+      --fm: #00BFA5;
+      --fl: #F5F6FF;
+      --fla: #E8EAFF;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: #1E2259;
+      overflow-x: hidden;
+      margin: 0;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Syne', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    /* ── Navbar ── */
+    #navbar {
+      transition: box-shadow 0.3s, background 0.3s, backdrop-filter 0.3s;
+    }
+    #navbar.scrolled {
+      background: rgba(255,255,255,0.97) !important;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 24px rgba(92,106,196,0.10);
+    }
+    .nav-link {
+      position: relative;
+      font-weight: 500;
+      font-size: 0.8125rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #1E2259;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--fp);
+      transition: width 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .nav-link:hover { color: var(--fp); }
+    .nav-link:hover::after { width: 100%; }
+    .nav-link:focus-visible { outline: 2px solid var(--fp); outline-offset: 3px; border-radius: 3px; }
+
+    /* ── Hero ── */
+    .hero-bg {
+      background-image:
+        linear-gradient(135deg, rgba(30,34,89,0.90) 0%, rgba(92,106,196,0.68) 100%),
+        url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1920&q=85&fit=crop');
+      background-size: cover;
+      background-position: center top;
+    }
+
+    /* ── Pulse for 24/7 badge ── */
+    @keyframes pulse-dot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50%       { transform: scale(1.5); opacity: 0.4; }
+    }
+    .dot-pulse { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Syne', sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border-radius: 10px;
+      padding: 13px 26px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: transform 0.2s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.2s, background 0.2s, color 0.2s;
+    }
+    .btn:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .btn:active { transform: translateY(1px) !important; }
+
+    .btn-primary {
+      background: var(--fp);
+      color: white;
+      box-shadow: 0 4px 18px rgba(92,106,196,0.30);
+    }
+    .btn-primary:hover { background: #4a58b2; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(92,106,196,0.40); }
+
+    .btn-mint {
+      background: var(--fm);
+      color: white;
+      box-shadow: 0 4px 18px rgba(0,191,165,0.28);
+    }
+    .btn-mint:hover { background: #00a88f; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,191,165,0.38); }
+
+    .btn-outline-white {
+      background: transparent;
+      color: white;
+      border: 2px solid rgba(255,255,255,0.7);
+    }
+    .btn-outline-white:hover { background: white; color: var(--fd); transform: translateY(-2px); }
+
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--fp);
+      border: 2px solid var(--fp);
+    }
+    .btn-outline-dark:hover { background: var(--fp); color: white; transform: translateY(-2px); }
+
+    /* ── Cards ── */
+    .diff-card {
+      border-top: 3px solid transparent;
+      transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .diff-card:hover {
+      border-top-color: var(--fp);
+      box-shadow: 0 16px 40px rgba(92,106,196,0.13);
+      transform: translateY(-5px);
+    }
+
+    .service-card {
+      transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(92,106,196,0.16);
+    }
+
+    /* ── Section label ── */
+    .section-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--fp);
+      display: block;
+    }
+
+    /* ── Stat number ── */
+    .stat-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--fp);
+      line-height: 1;
+    }
+
+    /* ── Testimonials ── */
+    .swiper-pagination-bullet-active { background: var(--fp) !important; }
+
+    /* ── Gallery ── */
+    .gal-item { overflow: hidden; border-radius: 14px; cursor: zoom-in; }
+    .gal-item img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.5s cubic-bezier(0.34,1.56,0.64,1);
+      display: block;
+    }
+    .gal-item:hover img { transform: scale(1.07); }
+
+    /* ── Lightbox ── */
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(5,7,30,0.94);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img { max-width: 90vw; max-height: 78vh; border-radius: 10px; object-fit: contain; }
+    .lb-btn {
+      background: rgba(255,255,255,0.12);
+      border: none;
+      color: white;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .lb-btn:hover { background: rgba(255,255,255,0.25); }
+
+    /* ── CTA dark section ── */
+    .cta-dark {
+      background: var(--fd);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-dark::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(92,106,196,0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-dark::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -60px;
+      width: 350px; height: 350px;
+      background: radial-gradient(circle, rgba(0,191,165,0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ── Form ── */
+    .form-field {
+      width: 100%;
+      border: 1.5px solid #D8DAEC;
+      border-radius: 9px;
+      padding: 11px 15px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      color: var(--fd);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      background: white;
+    }
+    .form-field:focus {
+      border-color: var(--fp);
+      box-shadow: 0 0 0 3px rgba(92,106,196,0.12);
+    }
+    .form-field::placeholder { color: #9CA3AF; }
+
+    /* ── WhatsApp float ── */
+    #wa-float {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 500;
+      width: 56px; height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+      text-decoration: none;
+      transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.3s;
+    }
+    #wa-float:hover { transform: scale(1.1); box-shadow: 0 8px 30px rgba(37,211,102,0.55); }
+    #wa-float i { color: white; font-size: 1.5rem; }
+
+    /* ── Scroll top ── */
+    #scroll-top {
+      position: fixed;
+      bottom: 90px; right: 24px;
+      z-index: 400;
+      width: 42px; height: 42px;
+      background: var(--fl);
+      border: 1.5px solid var(--fla);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--fp);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.3s, transform 0.3s, background 0.2s;
+    }
+    #scroll-top.show { opacity: 1; transform: translateY(0); }
+    #scroll-top:hover { background: var(--fp); color: white; }
+
+    /* ── Popup ── */
+    #popup-overlay {
+      position: fixed; inset: 0;
+      background: rgba(30,34,89,0.55);
+      backdrop-filter: blur(5px);
+      z-index: 8000;
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.35s;
+    }
+    #popup-overlay.visible { opacity: 1; pointer-events: all; }
+    #popup-box {
+      transform: translateY(24px) scale(0.97);
+      transition: transform 0.4s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    #popup-overlay.visible #popup-box { transform: translateY(0) scale(1); }
+
+    /* ── Mobile nav ── */
+    #mobile-panel {
+      display: none;
+      position: fixed;
+      top: 80px; left: 0; right: 0;
+      background: white;
+      padding: 20px 24px 28px;
+      box-shadow: 0 10px 40px rgba(92,106,196,0.13);
+      z-index: 999;
+      flex-direction: column;
+      gap: 4px;
+    }
+    #mobile-panel.open { display: flex; }
+    .mobile-link {
+      display: block;
+      padding: 11px 0;
+      font-weight: 500;
+      color: var(--ft);
+      text-decoration: none;
+      border-bottom: 1px solid #F0F1FF;
+      transition: color 0.2s;
+    }
+    .mobile-link:hover { color: var(--fp); }
+
+    @media (max-width: 1023px) {
+      #desktop-nav, #desktop-ctas { display: none !important; }
+      #hamburger { display: flex !important; }
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+<!-- ═══════════════════════════════════════
+     POPUP DE BIENVENIDA
+═══════════════════════════════════════ -->
+<div id="popup-overlay" role="dialog" aria-modal="true" aria-label="Aviso de urgencias">
+  <div id="popup-box" class="bg-white rounded-2xl p-8 max-w-sm mx-4 text-center relative shadow-2xl w-full">
+    <button onclick="closePopup()" aria-label="Cerrar"
+      class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full text-fg hover:bg-fl transition-colors text-lg focus-visible:outline-2 focus-visible:outline-fp">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="w-14 h-14 bg-fm/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+      <i class="fa-regular fa-clock text-fm text-2xl"></i>
+    </div>
+    <span class="inline-flex items-center gap-2 bg-fm/10 text-fm text-[0.7rem] font-semibold px-3 py-1.5 rounded-full mb-4 tracking-widest uppercase">
+      <span class="w-1.5 h-1.5 bg-fm rounded-full dot-pulse"></span>
+      Abiertos Ahora
+    </span>
+    <h3 class="font-display text-2xl font-bold text-fd mb-2">Urgencias 24 Horas</h3>
+    <p class="text-fg text-sm leading-relaxed mb-6">¿Dolor dental? No esperes. Estamos disponibles las 24 horas, los 365 días del año.</p>
+    <a href="tel:4772906504" class="btn btn-mint w-full justify-center mb-3 focus-visible:outline-fm">
+      <i class="fa-solid fa-phone"></i> Llamar: 477 290 6504
+    </a>
+    <a href="https://wa.me/524772906504?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20FARA%20DENT"
+       target="_blank" rel="noopener"
+       class="btn btn-primary w-full justify-center focus-visible:outline-fp">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     WHATSAPP FLOTANTE
+═══════════════════════════════════════ -->
+<a id="wa-float"
+   href="https://wa.me/524772906504?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20FARA%20DENT"
+   target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- Scroll to top -->
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <i class="fa-solid fa-arrow-up text-sm"></i>
+</button>
+
+<!-- ═══════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════ -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-100">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between h-[110px]">
+
+    <a href="#inicio" class="flex-shrink-0 focus-visible:outline-2 focus-visible:outline-fp rounded-sm">
+      <img src="brand_assets/FARADENT-LOGO.png" alt="FARA DENT — Innovación en Odontología" class="h-[100px] w-auto">
+    </a>
+
+    <div id="desktop-nav" class="hidden lg:flex items-center gap-8">
+      <a href="#inicio"       class="nav-link">Inicio</a>
+      <a href="#servicios"    class="nav-link">Servicios</a>
+      <a href="#nosotros"     class="nav-link">Nosotros</a>
+      <a href="#testimonios"  class="nav-link">Testimonios</a>
+      <a href="#contacto"     class="nav-link">Contacto</a>
+    </div>
+
+    <div id="desktop-ctas" class="hidden lg:flex items-center gap-3">
+      <a href="tel:4772906504"
+         class="flex items-center gap-2 text-fd text-sm font-medium hover:text-fp transition-colors focus-visible:outline-2 focus-visible:outline-fp rounded-sm">
+        <i class="fa-solid fa-phone text-fp text-xs"></i>
+        477 290 6504
+      </a>
+      <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+         class="btn btn-mint focus-visible:outline-fm" style="padding:10px 20px;font-size:0.82rem;">
+        Agendar Cita
+      </a>
+    </div>
+
+    <!-- Hamburger -->
+    <button id="hamburger" onclick="toggleMenu()"
+      aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-panel"
+      class="hidden flex-col gap-[5px] p-2 cursor-pointer focus-visible:outline-2 focus-visible:outline-fp rounded-md">
+      <span class="block w-6 h-0.5 bg-fd rounded transition-all" id="hb1"></span>
+      <span class="block w-6 h-0.5 bg-fd rounded transition-all" id="hb2"></span>
+      <span class="block w-6 h-0.5 bg-fd rounded transition-all" id="hb3"></span>
+    </button>
+  </div>
+
+  <!-- Mobile panel -->
+  <div id="mobile-panel">
+    <a href="#inicio"       class="mobile-link" onclick="closeMenu()">Inicio</a>
+    <a href="#servicios"    class="mobile-link" onclick="closeMenu()">Servicios</a>
+    <a href="#nosotros"     class="mobile-link" onclick="closeMenu()">Nosotros</a>
+    <a href="#testimonios"  class="mobile-link" onclick="closeMenu()">Testimonios</a>
+    <a href="#contacto"     class="mobile-link" onclick="closeMenu()">Contacto</a>
+    <div class="flex flex-col gap-3 pt-4">
+      <a href="tel:4772906504" class="btn btn-outline-dark justify-center">
+        <i class="fa-solid fa-phone"></i> 477 290 6504
+      </a>
+      <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+         class="btn btn-mint justify-center" onclick="closeMenu()">
+        Agendar Cita
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════
+     1. HERO
+═══════════════════════════════════════ -->
+<section id="inicio" class="hero-bg min-h-screen flex items-center pt-[80px] relative">
+  <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 w-full">
+    <div class="max-w-2xl xl:max-w-3xl">
+
+      <!-- LOGO PROMINENTE EN HERO -->
+      <div class="mb-10" data-aos="fade-down" data-aos-delay="0">
+        <img src="brand_assets/FARADENT-LOGO.png"
+             alt="FARA DENT — Innovación en Odontología"
+             style="filter: brightness(0) invert(1); height: 80px; width: auto;">
+      </div>
+
+      <div class="flex flex-wrap gap-3 mb-8" data-aos="fade-up" data-aos-delay="80">
+        <span class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/20">
+          <span class="w-2 h-2 bg-fm rounded-full dot-pulse"></span>
+          Abierto 24/7 · 365 días
+        </span>
+        <span class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-sm text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/20">
+          <i class="fa-solid fa-star text-yellow-400 text-xs"></i>
+          4.8 en Google · 96 reseñas
+        </span>
+      </div>
+
+      <h1 class="font-display text-4xl sm:text-5xl lg:text-[4.5rem] font-bold text-white leading-[1.08] mb-6"
+          data-aos="fade-up" data-aos-delay="160">
+        Tu Dentista,<br>
+        <span class="text-fm">Donde Tú</span><br>
+        Estés. 24h.
+      </h1>
+
+      <p class="text-white/80 text-lg sm:text-xl leading-relaxed mb-10 max-w-xl"
+         data-aos="fade-up" data-aos-delay="240">
+        La primera clínica dental móvil en León, Gto. Urgencias dentales, blanqueamiento, diseño de sonrisa y más — a domicilio o en clínica.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4" data-aos="fade-up" data-aos-delay="320">
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="btn btn-mint focus-visible:outline-fm">
+          <i class="fa-regular fa-calendar-check"></i>
+          Agendar Cita Online
+        </a>
+        <a href="tel:4772906504" class="btn btn-outline-white focus-visible:outline-white">
+          <i class="fa-solid fa-phone"></i>
+          Llamar: 477 290 6504
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     2. DIFERENCIADORES
+═══════════════════════════════════════ -->
+<section class="py-20 bg-white" id="diferenciadores">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <span class="section-label mb-3">¿Por qué FARA DENT?</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-fd">Odontología sin Fronteras</h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="diff-card bg-fl rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-16 h-16 bg-fp/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+          <i class="fa-solid fa-house-medical text-fp text-2xl"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-fd mb-2">Dentista a Domicilio</h3>
+        <p class="text-fg text-sm leading-relaxed">Vamos hasta tu casa, oficina o empresa. Sin filas, sin traslados.</p>
+      </div>
+
+      <div class="diff-card bg-fl rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="80">
+        <div class="w-16 h-16 bg-fm/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+          <i class="fa-regular fa-clock text-fm text-2xl"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-fd mb-2">24 Horas / 365 Días</h3>
+        <p class="text-fg text-sm leading-relaxed">Urgencias dentales a cualquier hora del día o de la noche.</p>
+      </div>
+
+      <div class="diff-card bg-fl rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="160">
+        <div class="w-16 h-16 bg-yellow-50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+          <i class="fa-solid fa-star text-yellow-500 text-2xl"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-fd mb-2">4.8 en Google</h3>
+        <p class="text-fg text-sm leading-relaxed">Más de 96 pacientes satisfechos avalan nuestra calidad y atención.</p>
+      </div>
+
+      <div class="diff-card bg-fl rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="240">
+        <div class="w-16 h-16 bg-fp/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
+          <i class="fa-solid fa-building text-fp text-2xl"></i>
+        </div>
+        <h3 class="font-display text-lg font-bold text-fd mb-2">Odontología Empresarial</h3>
+        <p class="text-fg text-sm leading-relaxed">Convenios especiales para empresas y sus colaboradores.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     3. SERVICIOS
+═══════════════════════════════════════ -->
+<section id="servicios" class="py-20 bg-fl">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <span class="section-label mb-3">Lo que hacemos</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-fd mb-4">Nuestros Servicios</h2>
+      <p class="text-fg max-w-lg mx-auto text-sm leading-relaxed">Desde tu primera revisión hasta el diseño de sonrisa que siempre soñaste.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
+
+      <!-- Diseño de Sonrisa -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="0">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-regular fa-face-smile text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Diseño de Sonrisa</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Plan personalizado y resultados naturales que transforman tu confianza.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline focus-visible:outline-2 focus-visible:outline-fp">Agendar →</a>
+      </div>
+
+      <!-- Blanqueamiento -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="40">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-tooth text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Blanqueamiento Dental</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Resultados visibles desde la primera sesión con tecnología de punta.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+      <!-- Carillas -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="80">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-gem text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Carillas Dentales</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Veneers de porcelana o composite para una sonrisa perfecta y duradera.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+      <!-- Limpieza -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="120">
+        <div class="w-12 h-12 bg-fm/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-shield-heart text-fm text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Limpieza Profesional</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Profilaxis dental para mantener dientes y encías en óptimas condiciones.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+      <!-- Ortodoncia -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="160">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-teeth text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Ortodoncia</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Brackets y alineadores invisibles para corregir tu mordida con precisión.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+      <!-- Implantes -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="200">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-syringe text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Implantes Dentales</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">La solución definitiva para dientes perdidos. Natural y duradero.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+      <!-- Cirugía -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="240">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-stethoscope text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Cirugía Oral</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Extracciones y procedimientos quirúrgicos con cuidado especializado.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+      <!-- Urgencias — highlighted -->
+      <div class="service-card bg-gradient-to-br from-fm to-[#009688] rounded-2xl p-6 text-white shadow-[0_4px_24px_rgba(0,191,165,0.30)]" data-aos="fade-up" data-aos-delay="280">
+        <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-regular fa-clock text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-sm mb-2">Urgencias 24 Horas</h3>
+        <p class="text-white/85 text-xs leading-relaxed mb-4">¿Dolor dental de madrugada? Siempre estamos aquí para ti.</p>
+        <a href="tel:4772906504" class="text-white text-xs font-semibold hover:underline">Llamar Ahora →</a>
+      </div>
+
+      <!-- Domicilio — highlighted -->
+      <div class="service-card bg-gradient-to-br from-fp to-[#4a56b4] rounded-2xl p-6 text-white shadow-[0_4px_24px_rgba(92,106,196,0.32)]" data-aos="fade-up" data-aos-delay="320">
+        <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-house-medical text-white text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-sm mb-2">Dentista a Domicilio</h3>
+        <p class="text-white/85 text-xs leading-relaxed mb-4">Tu comodidad primero. Vamos hasta donde tú estés en León, Gto.</p>
+        <a href="https://wa.me/524772906504" target="_blank" rel="noopener"
+           class="text-white text-xs font-semibold hover:underline">Solicitar →</a>
+      </div>
+
+      <!-- Empresarial -->
+      <div class="service-card bg-white rounded-2xl p-6 shadow-[0_2px_16px_rgba(92,106,196,0.07)]" data-aos="fade-up" data-aos-delay="360">
+        <div class="w-12 h-12 bg-fp/10 rounded-xl flex items-center justify-center mb-4">
+          <i class="fa-solid fa-building-user text-fp text-xl"></i>
+        </div>
+        <h3 class="font-display font-bold text-fd text-sm mb-2">Odontología Empresarial</h3>
+        <p class="text-fg text-xs leading-relaxed mb-4">Convenios corporativos para cuidar la salud dental de tu equipo.</p>
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="text-fp text-xs font-semibold hover:underline">Agendar →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     4. NOSOTROS / ¿POR QUÉ ELEGIRNOS?
+═══════════════════════════════════════ -->
+<section id="nosotros" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-14 xl:gap-20 items-center">
+
+      <!-- Image -->
+      <div class="relative" data-aos="fade-right">
+        <div class="rounded-3xl overflow-hidden aspect-[4/3] shadow-[0_12px_48px_rgba(92,106,196,0.15)]">
+          <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=900&q=85&fit=crop"
+               alt="Equipo FARA DENT atendiendo paciente" class="w-full h-full object-cover" loading="lazy">
+        </div>
+        <!-- Floating badge -->
+        <div class="absolute -bottom-5 -right-3 sm:-right-6 bg-white rounded-2xl px-5 py-4 shadow-xl border border-fla/60">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-fm/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-award text-fm"></i>
+            </div>
+            <div>
+              <div class="font-display font-bold text-fd text-lg leading-none">4.8 ⭐</div>
+              <div class="text-fg text-xs mt-0.5">96 reseñas · Google</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div data-aos="fade-left">
+        <span class="section-label mb-3">Quiénes somos</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-fd mb-6 leading-tight">¿Por qué elegirnos?</h2>
+        <p class="text-fg leading-[1.78] mb-10 text-base">
+          En FARA DENT lideramos la odontología moderna en León, Guanajuato. Nuestro enfoque está en la
+          <strong class="text-ft">Estética Dental</strong> y las
+          <strong class="text-ft">Urgencias Dentales</strong>. Contamos con tecnología de punta y un equipo de profesionales
+          comprometidos con tu bienestar. Tu sonrisa es nuestra prioridad.
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-10">
+          <div class="text-center">
+            <div class="stat-num" data-count="96" id="cnt-reviews">+96</div>
+            <div class="text-fg text-xs mt-1.5">Reseñas Google</div>
+          </div>
+          <div class="text-center">
+            <div class="stat-num text-[2.6rem]" style="color:var(--fp)">4.8</div>
+            <div class="text-fg text-xs mt-1.5">Calificación ⭐</div>
+          </div>
+          <div class="text-center">
+            <div class="font-display text-[3rem] font-extrabold leading-none" style="color:var(--fm)">24h</div>
+            <div class="text-fg text-xs mt-1.5">Disponibilidad</div>
+          </div>
+          <div class="text-center">
+            <div class="stat-num">+5</div>
+            <div class="text-fg text-xs mt-1.5">Años exp.</div>
+          </div>
+        </div>
+
+        <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+           class="btn btn-primary focus-visible:outline-fp">
+          <i class="fa-regular fa-calendar-check"></i>
+          Agendar Mi Primera Cita
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     5. TESTIMONIOS
+═══════════════════════════════════════ -->
+<section id="testimonios" class="py-20 bg-fl">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <span class="section-label mb-3">Reseñas reales</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-fd mb-4">Lo que dicen nuestros pacientes</h2>
+      <div class="flex items-center justify-center gap-2 text-fg text-sm">
+        <i class="fa-brands fa-google text-fp"></i>
+        <span>96 reseñas en Google · Calificación 4.8 / 5</span>
+      </div>
+    </div>
+
+    <div class="swiper testimonialsSwiper pb-12" data-aos="fade-up">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide h-auto">
+          <div class="bg-white rounded-2xl p-7 h-full shadow-[0_4px_24px_rgba(92,106,196,0.07)]">
+            <div class="flex gap-0.5 mb-5">
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+            </div>
+            <p class="text-ft leading-[1.72] mb-6">"Excelente servicio y muy buena atención hacia los pacientes. El doctor es muy profesional y me hizo sentir cómoda desde el primer momento."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 bg-fp/10 rounded-full flex items-center justify-center font-display font-bold text-fp text-sm">M</div>
+              <div>
+                <div class="font-semibold text-ft text-sm">María G.</div>
+                <div class="text-fg text-xs">Paciente verificada · Google</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto">
+          <div class="bg-white rounded-2xl p-7 h-full shadow-[0_4px_24px_rgba(92,106,196,0.07)]">
+            <div class="flex gap-0.5 mb-5">
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+            </div>
+            <p class="text-ft leading-[1.72] mb-6">"La atención del doctor es muy atenta y siempre está al pendiente del paciente. Lo recomiendo ampliamente, especialmente para urgencias."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 bg-fm/10 rounded-full flex items-center justify-center font-display font-bold text-fm text-sm">J</div>
+              <div>
+                <div class="font-semibold text-ft text-sm">Jorge L.</div>
+                <div class="text-fg text-xs">Paciente verificado · Google</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto">
+          <div class="bg-white rounded-2xl p-7 h-full shadow-[0_4px_24px_rgba(92,106,196,0.07)]">
+            <div class="flex gap-0.5 mb-5">
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+            </div>
+            <p class="text-ft leading-[1.72] mb-6">"Excelente atención y seguimiento. El servicio a domicilio es increíble, no tuve que salir de casa y la atención fue de primera."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 bg-fp/10 rounded-full flex items-center justify-center font-display font-bold text-fp text-sm">A</div>
+              <div>
+                <div class="font-semibold text-ft text-sm">Ana R.</div>
+                <div class="text-fg text-xs">Paciente verificada · Google</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto">
+          <div class="bg-white rounded-2xl p-7 h-full shadow-[0_4px_24px_rgba(92,106,196,0.07)]">
+            <div class="flex gap-0.5 mb-5">
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+            </div>
+            <p class="text-ft leading-[1.72] mb-6">"Llegaron a mi domicilio en tiempo récord. El blanqueamiento quedó espectacular. Sin duda el mejor dentista en León."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 bg-fp/10 rounded-full flex items-center justify-center font-display font-bold text-fp text-sm">C</div>
+              <div>
+                <div class="font-semibold text-ft text-sm">Carlos M.</div>
+                <div class="text-fg text-xs">Paciente verificado · Google</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide h-auto">
+          <div class="bg-white rounded-2xl p-7 h-full shadow-[0_4px_24px_rgba(92,106,196,0.07)]">
+            <div class="flex gap-0.5 mb-5">
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i><i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+            </div>
+            <p class="text-ft leading-[1.72] mb-6">"Tuve una urgencia a las 2 de la mañana y respondieron de inmediato. Profesionales de verdad. Toda la familia ya es paciente de FARA DENT."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 bg-fm/10 rounded-full flex items-center justify-center font-display font-bold text-fm text-sm">P</div>
+              <div>
+                <div class="font-semibold text-ft text-sm">Patricia V.</div>
+                <div class="text-fg text-xs">Paciente verificada · Google</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="swiper-pagination mt-6"></div>
+    </div>
+
+    <div class="text-center mt-6" data-aos="fade-up">
+      <a href="https://www.google.com/maps/search/FARA+DENT+León+Guanajuato" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 text-fp font-semibold hover:underline text-sm focus-visible:outline-2 focus-visible:outline-fp rounded-sm">
+        <i class="fa-brands fa-google"></i>
+        Ver todas las reseñas en Google
+        <i class="fa-solid fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     6. ANTES / DESPUÉS
+═══════════════════════════════════════ -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <span class="section-label mb-3">Nuestros resultados</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-fd mb-4">Antes &amp; Después</h2>
+      <p class="text-fg max-w-sm mx-auto text-sm leading-relaxed">Resultados reales de nuestros tratamientos de estética dental.</p>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4" data-aos="fade-up">
+      <div class="gal-item aspect-square" onclick="openLb(0)" role="button" tabindex="0" aria-label="Ver imagen 1">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80&fit=crop" alt="Diseño de sonrisa resultado" loading="lazy">
+      </div>
+      <div class="gal-item aspect-square" onclick="openLb(1)" role="button" tabindex="0" aria-label="Ver imagen 2">
+        <img src="https://images.unsplash.com/photo-1598256993784-27d72c0c3900?w=600&q=80&fit=crop" alt="Blanqueamiento dental resultado" loading="lazy">
+      </div>
+      <div class="gal-item aspect-square" onclick="openLb(2)" role="button" tabindex="0" aria-label="Ver imagen 3">
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80&fit=crop" alt="Tratamiento dental resultado" loading="lazy">
+      </div>
+      <div class="gal-item aspect-square" onclick="openLb(3)" role="button" tabindex="0" aria-label="Ver imagen 4">
+        <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=600&q=80&fit=crop" alt="Carillas dentales resultado" loading="lazy">
+      </div>
+      <div class="gal-item aspect-square" onclick="openLb(4)" role="button" tabindex="0" aria-label="Ver imagen 5">
+        <img src="https://images.unsplash.com/photo-1581452912330-45f9eae12bc8?w=600&q=80&fit=crop" alt="Estética dental resultado" loading="lazy">
+      </div>
+      <div class="gal-item aspect-square" onclick="openLb(5)" role="button" tabindex="0" aria-label="Ver imagen 6">
+        <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=600&q=80&fit=crop" alt="Ortodoncia resultado" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Galería">
+  <button class="lb-btn" style="position:absolute;top:20px;right:20px;" onclick="closeLb()" aria-label="Cerrar">
+    <i class="fa-solid fa-xmark"></i>
+  </button>
+  <img id="lb-img" src="" alt="Resultado tratamiento FARA DENT">
+  <div class="flex gap-3">
+    <button class="lb-btn" onclick="lbPrev()" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lb-btn" onclick="lbNext()" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     7. CTA CENTRAL
+═══════════════════════════════════════ -->
+<section class="cta-dark py-24">
+  <div class="max-w-3xl mx-auto px-5 lg:px-8 text-center relative z-10" data-aos="fade-up">
+    <span class="inline-flex items-center gap-2 bg-fm/20 text-fm text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase">
+      <span class="w-1.5 h-1.5 bg-fm rounded-full dot-pulse"></span>
+      Disponibles Ahora
+    </span>
+    <h2 class="font-display text-3xl sm:text-5xl font-bold text-white mb-6 leading-tight">
+      ¿Listo para transformar<br>tu sonrisa?
+    </h2>
+    <p class="text-white/65 text-lg leading-relaxed mb-10">
+      Agenda tu primera cita de diagnóstico sin compromiso.<br>¡Te esperamos las 24 horas!
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+         class="btn btn-mint focus-visible:outline-fm">
+        <i class="fa-regular fa-calendar-check"></i> Agendar Mi Cita
+      </a>
+      <a href="https://wa.me/524772906504?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20FARA%20DENT"
+         target="_blank" rel="noopener"
+         class="btn btn-outline-white focus-visible:outline-white">
+        <i class="fa-brands fa-whatsapp" style="color:#25D366"></i>
+        WhatsApp: 477 290 6504
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     8. CONTACTO
+═══════════════════════════════════════ -->
+<section id="contacto" class="py-20 bg-fl">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+
+    <div class="text-center mb-14" data-aos="fade-up">
+      <span class="section-label mb-3">Estamos aquí</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-fd">Contáctanos</h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+      <!-- Formulario -->
+      <div data-aos="fade-right">
+        <div class="bg-white rounded-3xl p-8 shadow-[0_4px_32px_rgba(92,106,196,0.08)] border border-fla/30">
+          <h3 class="font-display font-bold text-fd text-xl mb-6">Envíanos un mensaje</h3>
+          <form id="contact-form" onsubmit="submitForm(event)" class="space-y-4" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-fd text-sm font-medium mb-1.5" for="f-name">
+                  Nombre <span class="text-red-500">*</span>
+                </label>
+                <input type="text" id="f-name" name="name" required
+                       placeholder="Tu nombre completo" class="form-field">
+              </div>
+              <div>
+                <label class="block text-fd text-sm font-medium mb-1.5" for="f-phone">
+                  Teléfono <span class="text-red-500">*</span>
+                </label>
+                <input type="tel" id="f-phone" name="phone" required
+                       placeholder="477 000 0000" class="form-field">
+              </div>
+            </div>
+            <div>
+              <label class="block text-fd text-sm font-medium mb-1.5" for="f-email">
+                Correo electrónico
+              </label>
+              <input type="email" id="f-email" name="email"
+                     placeholder="tu@correo.com" class="form-field">
+            </div>
+            <div>
+              <label class="block text-fd text-sm font-medium mb-1.5" for="f-service">
+                Servicio de interés
+              </label>
+              <select id="f-service" name="service" class="form-field">
+                <option value="">Selecciona un servicio...</option>
+                <option>Diseño de Sonrisa</option>
+                <option>Blanqueamiento Dental</option>
+                <option>Carillas Dentales</option>
+                <option>Limpieza Profesional</option>
+                <option>Ortodoncia</option>
+                <option>Implantes Dentales</option>
+                <option>Cirugía Oral</option>
+                <option>Urgencias 24h</option>
+                <option>Dentista a Domicilio</option>
+                <option>Odontología Empresarial</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-fd text-sm font-medium mb-1.5" for="f-msg">Mensaje</label>
+              <textarea id="f-msg" name="message" rows="4"
+                        placeholder="¿En qué podemos ayudarte?"
+                        class="form-field resize-none"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-full justify-center focus-visible:outline-fp">
+              <i class="fa-regular fa-paper-plane"></i>
+              Enviar Mensaje
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Info + Mapa -->
+      <div class="flex flex-col gap-6" data-aos="fade-left">
+
+        <div class="bg-white rounded-3xl p-8 shadow-[0_4px_32px_rgba(92,106,196,0.08)] border border-fla/30">
+          <h3 class="font-display font-bold text-fd text-xl mb-6">Información de contacto</h3>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 bg-fp/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-location-dot text-fp"></i>
+              </div>
+              <div>
+                <div class="text-fd font-medium text-sm mb-0.5">Dirección</div>
+                <div class="text-fg text-sm leading-relaxed">Blvd. Mariano Escobedo Poniente #4602 Local 11,<br>Jardines de Jerez, León, Gto. 37530</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-fp/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fa-solid fa-phone text-fp"></i>
+              </div>
+              <div>
+                <div class="text-fd font-medium text-sm mb-0.5">Teléfono / WhatsApp</div>
+                <a href="tel:4772906504" class="text-fg text-sm hover:text-fp transition-colors">477 290 6504</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-fp/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fa-regular fa-envelope text-fp"></i>
+              </div>
+              <div>
+                <div class="text-fd font-medium text-sm mb-0.5">Email</div>
+                <a href="mailto:faradentcorp@gmail.com" class="text-fg text-sm hover:text-fp transition-colors">faradentcorp@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div class="w-10 h-10 bg-fm/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <i class="fa-regular fa-clock text-fm"></i>
+              </div>
+              <div>
+                <div class="text-fd font-medium text-sm mb-0.5">Horario</div>
+                <div class="text-fm text-sm font-semibold">Abierto las 24 horas · 365 días</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps -->
+        <div class="bg-white rounded-3xl overflow-hidden shadow-[0_4px_32px_rgba(92,106,196,0.08)] border border-fla/30 flex-1 min-h-[220px]">
+          <iframe
+            src="https://maps.google.com/maps?q=Blvd+Mariano+Escobedo+Poniente+4602+León+Guanajuato+México&output=embed&z=15"
+            width="100%" height="100%"
+            style="min-height:220px;border:0;display:block;"
+            allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación FARA DENT — León, Guanajuato">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer class="bg-fd text-white py-14">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
+
+      <!-- Brand -->
+      <div class="sm:col-span-2">
+        <img src="brand_assets/FARADENT-LOGO.png" alt="FARA DENT"
+             class="h-[128px] w-auto mb-4" style="filter:brightness(0) invert(1);opacity:0.88;">
+        <p class="text-white/55 text-sm leading-relaxed max-w-xs mb-5">
+          La primera clínica dental móvil en León, Guanajuato. Urgencias 24 horas, servicio a domicilio y la mejor atención dental de la ciudad.
+        </p>
+        <div class="flex gap-3">
+          <a href="https://www.facebook.com/Faradent.mx" target="_blank" rel="noopener" aria-label="Facebook"
+             class="w-9 h-9 bg-white/10 hover:bg-fp rounded-lg flex items-center justify-center transition-colors focus-visible:outline-2 focus-visible:outline-fp">
+            <i class="fa-brands fa-facebook-f text-sm"></i>
+          </a>
+          <a href="https://www.instagram.com/faradenthome/" target="_blank" rel="noopener" aria-label="Instagram"
+             class="w-9 h-9 bg-white/10 hover:bg-fp rounded-lg flex items-center justify-center transition-colors focus-visible:outline-2 focus-visible:outline-fp">
+            <i class="fa-brands fa-instagram text-sm"></i>
+          </a>
+          <a href="https://wa.me/524772906504" target="_blank" rel="noopener" aria-label="WhatsApp"
+             class="w-9 h-9 bg-white/10 hover:bg-[#25D366] rounded-lg flex items-center justify-center transition-colors">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Nav links -->
+      <div>
+        <h4 class="font-display font-bold text-white text-xs tracking-[0.14em] uppercase mb-5">Navegación</h4>
+        <ul class="space-y-3 text-white/55 text-sm">
+          <li><a href="#inicio"      class="hover:text-white transition-colors">Inicio</a></li>
+          <li><a href="#servicios"   class="hover:text-white transition-colors">Servicios</a></li>
+          <li><a href="#nosotros"    class="hover:text-white transition-colors">Nosotros</a></li>
+          <li><a href="#testimonios" class="hover:text-white transition-colors">Testimonios</a></li>
+          <li><a href="#contacto"    class="hover:text-white transition-colors">Contacto</a></li>
+          <li>
+            <a href="https://bit.ly/CitasFaradentHome" target="_blank" rel="noopener"
+               class="hover:text-white transition-colors">Agendar Cita</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact quick -->
+      <div>
+        <h4 class="font-display font-bold text-white text-xs tracking-[0.14em] uppercase mb-5">Contacto</h4>
+        <ul class="space-y-3 text-white/55 text-sm">
+          <li class="flex items-center gap-2">
+            <i class="fa-solid fa-phone text-fp text-xs w-4"></i>
+            <a href="tel:4772906504" class="hover:text-white transition-colors">477 290 6504</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-fm text-xs w-4"></i>
+            <a href="https://wa.me/524772906504" target="_blank" rel="noopener" class="hover:text-white transition-colors">WhatsApp</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-regular fa-envelope text-fp text-xs w-4"></i>
+            <a href="mailto:faradentcorp@gmail.com" class="hover:text-white transition-colors">faradentcorp@gmail.com</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <i class="fa-regular fa-clock text-fm text-xs w-4"></i>
+            <span class="text-fm font-semibold">24h · 365 días</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-white/35 text-sm">© 2025 FARA DENT. Todos los derechos reservados.</p>
+      <p class="text-white/25 text-xs">Clínica Dental · León, Guanajuato, México</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ═══════════════════════════════════════
+     SCRIPTS
+═══════════════════════════════════════ -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  // ── AOS
+  AOS.init({ duration: 680, easing: 'ease-out-cubic', once: true, offset: 50 });
+
+  // ── Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+    document.getElementById('scroll-top').classList.toggle('show', window.scrollY > 400);
+  }, { passive: true });
+
+  // ── Mobile menu
+  let menuOpen = false;
+  function toggleMenu() {
+    menuOpen = !menuOpen;
+    const panel = document.getElementById('mobile-panel');
+    const btn   = document.getElementById('hamburger');
+    panel.classList.toggle('open', menuOpen);
+    btn.setAttribute('aria-expanded', menuOpen);
+  }
+  function closeMenu() {
+    menuOpen = false;
+    document.getElementById('mobile-panel').classList.remove('open');
+    document.getElementById('hamburger').setAttribute('aria-expanded', false);
+  }
+
+  // ── Popup
+  setTimeout(() => {
+    document.getElementById('popup-overlay').classList.add('visible');
+  }, 1800);
+
+  function closePopup() {
+    document.getElementById('popup-overlay').classList.remove('visible');
+  }
+
+  setTimeout(() => { closePopup(); }, 9000);
+
+  // ── Swiper
+  new Swiper('.testimonialsSwiper', {
+    slidesPerView: 1,
+    spaceBetween: 20,
+    loop: true,
+    autoplay: { delay: 4500, disableOnInteraction: false },
+    pagination: { el: '.swiper-pagination', clickable: true },
+    breakpoints: {
+      640:  { slidesPerView: 1.4 },
+      768:  { slidesPerView: 2   },
+      1024: { slidesPerView: 3   },
+    },
+  });
+
+  // ── Counter animation
+  const cntEl = document.getElementById('cnt-reviews');
+  let counted = false;
+  const io = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting && !counted) {
+      counted = true;
+      const start = performance.now();
+      const dur = 1400;
+      function tick(now) {
+        const p = Math.min((now - start) / dur, 1);
+        const ease = 1 - Math.pow(1 - p, 3);
+        cntEl.textContent = '+' + Math.round(ease * 96);
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+  }, { threshold: 0.6 });
+  io.observe(cntEl);
+
+  // ── Lightbox
+  const lbSrcs = [
+    'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1400&q=90&fit=crop',
+    'https://images.unsplash.com/photo-1598256993784-27d72c0c3900?w=1400&q=90&fit=crop',
+    'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1400&q=90&fit=crop',
+    'https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=1400&q=90&fit=crop',
+    'https://images.unsplash.com/photo-1581452912330-45f9eae12bc8?w=1400&q=90&fit=crop',
+    'https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=1400&q=90&fit=crop',
+  ];
+  let lbIdx = 0;
+
+  function openLb(i) {
+    lbIdx = i;
+    document.getElementById('lb-img').src = lbSrcs[i];
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLb() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function lbPrev() {
+    lbIdx = (lbIdx - 1 + lbSrcs.length) % lbSrcs.length;
+    document.getElementById('lb-img').src = lbSrcs[lbIdx];
+  }
+  function lbNext() {
+    lbIdx = (lbIdx + 1) % lbSrcs.length;
+    document.getElementById('lb-img').src = lbSrcs[lbIdx];
+  }
+
+  document.getElementById('lightbox').addEventListener('click', e => {
+    if (e.target === document.getElementById('lightbox')) closeLb();
+  });
+
+  // Keyboard gallery items
+  document.querySelectorAll('.gal-item').forEach((el, i) => {
+    el.addEventListener('keydown', e => { if (e.key === 'Enter') openLb(i); });
+  });
+
+  // ── Form → WhatsApp
+  function submitForm(e) {
+    e.preventDefault();
+    const name    = document.getElementById('f-name').value.trim();
+    const phone   = document.getElementById('f-phone').value.trim();
+    const service = document.getElementById('f-service').value;
+    const msg     = document.getElementById('f-msg').value.trim();
+    if (!name || !phone) {
+      alert('Por favor ingresa tu nombre y teléfono.');
+      return;
+    }
+    const text = `Hola, soy ${name}. Me gustaría información sobre ${service || 'sus servicios'}. ${msg ? 'Mensaje: ' + msg + '. ' : ''}Mi teléfono: ${phone}`;
+    window.open('https://wa.me/524772906504?text=' + encodeURIComponent(text), '_blank');
+  }
+
+  // ── Global keyboard
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeLb(); closePopup(); closeMenu(); }
+    if (document.getElementById('lightbox').classList.contains('open')) {
+      if (e.key === 'ArrowLeft')  lbPrev();
+      if (e.key === 'ArrowRight') lbNext();
+    }
+  });
+</script>
+
+</body>
+</html>
